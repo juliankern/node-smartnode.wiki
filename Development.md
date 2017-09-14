@@ -2,5 +2,5 @@ To unlock some specific features (only the style guide for now), you need to act
 
 `export NODE_ENV=development`
 
-# Styleguide
+## Styleguide
 After you've activated the development mode, you can access the style guide once the server has started. Just point your browser to `/styleguide`.
