@@ -35,3 +35,6 @@ If you use `.error()` or `.fatal()` you'll notice, that a stack trace is automat
 `this._logger.withStack.debug(something);`. 
 
 The prefix `.withStack` can be added to every log function to append the stack trace.
+
+### Example
+![Logger Example](https://dev.jukn.de/LoggerExample.png)
