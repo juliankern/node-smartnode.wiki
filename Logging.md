@@ -13,8 +13,9 @@ class Something {
 // or plain
 const logger = new Logger();
 ```
-
 This enables the Logger to detect the calling file and provide better log messages.
+
+Right now Logger logs directly to the console and errors to `log/errors.log`. Normally `trace` and `debug` messages aren't shown, only in developer mode you'll be able to see them.
 
 The following log functions are available (and are prioritized in that order):
 
