@@ -27,4 +27,9 @@ The following log functions are available (and are prioritized in that order):
 - fatal
 - all
 
-They can be used like this: `this._logger.warn('Some thing', someVariable);`. If you use `.error()` or `.fatal()` you'll notice, that a stack trace is automatically added. If you want to add this on another function as well, for example for debugging purposes, you can use the Logger like this: `this._logger.withStack.debug(something);`. The prefix `withStack` can be added to every log function to append the stack trace.
+They can be used like this: 
+`this._logger.warn('Some thing', someVariable);`. 
+
+If you use `.error()` or `.fatal()` you'll notice, that a stack trace is automatically added. If you want to add this on another function as well, for example for debugging purposes, you can use the Logger like this:
+`this._logger.withStack.debug(something);`. 
+The prefix `withStack` can be added to every log function to append the stack trace.
