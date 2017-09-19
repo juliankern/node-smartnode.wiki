@@ -32,4 +32,5 @@ They can be used like this:
 
 If you use `.error()` or `.fatal()` you'll notice, that a stack trace is automatically added. If you want to add this on another function as well, for example for debugging purposes, you can use the Logger like this:
 `this._logger.withStack.debug(something);`. 
-The prefix `withStack` can be added to every log function to append the stack trace.
+
+The prefix `.withStack` can be added to every log function to append the stack trace.
